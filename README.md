@@ -3,10 +3,7 @@
 # 📦 BOARDS ORDERED 📦
 
 > [!WARNING]
-> **This branch (`flexray-integration`) has not been tested in a vehicle yet.**
-> The design passed a full pre-fabrication review ([`DESIGN_REVIEW_2026-11-08.md`](DESIGN_REVIEW_2026-11-08.md)),
-> and assembled boards have been ordered from JLCPCB. They have not arrived or been bench-tested yet.
-> The `main` branch holds the last stable design.
+> **This branch (`flexray-integration`) is being tested in a vehicle and firmware/signals mapped.**
 
 A small automotive ADAS harness pass-through box designed in KiCad, built for **Volvo/Polestar** vehicles. It sits inline on the camera/VCU harness and provides a fail-safe electrical bypass plus signal switching, protected against automotive power-rail transients and ESD.
 
