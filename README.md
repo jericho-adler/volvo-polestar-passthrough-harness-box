@@ -12,7 +12,7 @@ It sits inline on the camera/VCU harness and provides a fail-safe electrical byp
 protected against automotive power-rail transients and ESD. This branch adds a man-in-the-middle tap on the
 vehicle's FlexRay bus.
 
-![FlexRay case, exploded with the board in the tray, plus the assembled box and the lid underside](3D%20models/Case/FlexRay_Case_preview.png)
+![Assembled board render, showing the VCU and CAR Harness connectors, the XIAO RP2350 and the three relays](3D%20models/Polestar_Flexray_Final.png)
 
 ## Board
 
@@ -61,6 +61,8 @@ The original harness board — relay `K1` plus the two DG419 analog switches —
   It has STEP files for both halves, `Top.3mf`/`Bottom.3mf` ready to slice, and the parametric
   [build123d](https://github.com/gumyr/build123d) source `flexray_case.py`.
 
+  ![FlexRay case, exploded with the board in the tray, plus the assembled box and the lid underside](3D%20models/Case/FlexRay_Case_preview.png)
+
 ## Status
 
 | | |
@@ -75,7 +77,7 @@ The original harness board — relay `K1` plus the two DG419 analog switches —
 | | |
 |---|---|
 | [`PCB Files/`](PCB%20Files/) | KiCad project: `Polestar_Flexray.kicad_{pro,sch,pcb}` |
-| [`3D models/Case/`](3D%20models/Case/) | Enclosure (STEP, 3MF, build123d source, preview) |
+| [`3D models/`](3D%20models/) | Board render, and the enclosure in `Case/` (STEP, 3MF, build123d source, preview) |
 
 The schematic and board carry their own copies of every symbol and footprint, so the project opens on a
 fresh clone without any extra libraries. Some 3D models point at a personal model directory and will show
