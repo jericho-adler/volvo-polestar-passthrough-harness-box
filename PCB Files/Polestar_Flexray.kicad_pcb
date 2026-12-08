@@ -8300,7 +8300,7 @@
 		(pad "B1" thru_hole circle
 			(at 6.4 0.65)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -8311,7 +8311,7 @@
 		(pad "B2" thru_hole circle
 			(at 6 1.35)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CAMERA_P")
@@ -8322,7 +8322,7 @@
 		(pad "B3" thru_hole circle
 			(at 5.2 1.35)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CAMERA_N")
@@ -8333,7 +8333,7 @@
 		(pad "B4" thru_hole circle
 			(at 4.8 0.65)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VIN")
@@ -8344,7 +8344,7 @@
 		(pad "B5" thru_hole circle
 			(at 4.4 1.35)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-PadB5)")
@@ -8355,7 +8355,7 @@
 		(pad "B6" thru_hole circle
 			(at 4 0.65)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-PadB6)")
@@ -8366,7 +8366,7 @@
 		(pad "B7" thru_hole circle
 			(at 3.2 0.65)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-PadB7)")
@@ -8377,7 +8377,7 @@
 		(pad "B8" thru_hole circle
 			(at 2.8 1.35)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SBU 2")
@@ -8388,7 +8388,7 @@
 		(pad "B9" thru_hole circle
 			(at 2.4 0.65)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VIN")
@@ -8399,7 +8399,7 @@
 		(pad "B10" thru_hole circle
 			(at 2 1.35)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/COMMA_N")
@@ -8410,7 +8410,7 @@
 		(pad "B11" thru_hole circle
 			(at 1.2 1.35)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/COMMA_P")
@@ -8421,7 +8421,7 @@
 		(pad "B12" thru_hole circle
 			(at 0.8 0.65)
 			(size 0.65 0.65)
-			(drill 0.45)
+			(drill 0.4)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
