@@ -1,13 +1,20 @@
-# Volvo/Polestar Passthrough Harness Box
+# Volvo/Polestar Passthrough Harness Box — FlexRay
 
-# 📦 BOARDS ORDERED 📦
+# 🧪 PRODUCED, IN TESTING 🧪
 
 > [!WARNING]
 > **This branch (`flexray-integration`) is being tested in a vehicle and firmware/signals mapped.**
+> Assembled boards have been produced by JLCPCB. Treat the design as unproven until testing is finished.
+> The `main` branch holds the last stable design.
 
-A small automotive ADAS harness pass-through box designed in KiCad, built for **Volvo/Polestar** vehicles. It sits inline on the camera/VCU harness and provides a fail-safe electrical bypass plus signal switching, protected against automotive power-rail transients and ESD.
+A small automotive ADAS harness pass-through box designed in KiCad, built for **Volvo/Polestar** vehicles.
+It sits inline on the camera/VCU harness and provides a fail-safe electrical bypass plus signal switching,
+protected against automotive power-rail transients and ESD. This branch adds a man-in-the-middle tap on the
+vehicle's FlexRay bus.
 
-![Assembled board render, showing the VCU and CAR Harness connectors, the XIAO RP2350 and the three relays](3D%20models/Polestar_Flexray_Final.png)
+![FlexRay case, exploded with the board in the tray, plus the assembled box and the lid underside](3D%20models/Case/FlexRay_Case_preview.png)
+
+## Board
 
 - **Board:** 98.0 × 58.0 mm, 4-layer (F.Cu / In1.Cu=GND / In2.Cu / B.Cu), 80 components, 126 nets.
   Corners are radiused 3.8 mm, concentric with the four M3 mounting holes
@@ -17,14 +24,12 @@ A small automotive ADAS harness pass-through box designed in KiCad, built for **
 - **Protection:** PESD1CAN ESD diodes on signal lines at the connectors
 - **Connectors:** JAE MX34032NF4 (32-pin automotive, ×2) for the harness pass-through, plus a USB-C and Molex connector
 
-## FlexRay MITM (this branch)
+## FlexRay MITM
 
-This branch adds a **man-in-the-middle tap on the vehicle's FlexRay bus** (harness pins 29 & 30) to the
-existing pass-through box, so the bus can be observed and rewritten in transit rather than merely bridged.
-
-The FlexRay pair no longer runs straight from `J4` (car harness) to `J3` (VCU module). It is cut into two
-independent halves — `FR_VEH_P`/`FR_VEH_N` on `J4` and `FR_ECU_P`/`FR_ECU_N` on `J3` — each terminated in
-its own transceiver, with the microcontroller between them relaying frames.
+The FlexRay pair (harness pins 29 & 30) no longer runs straight from `J4` (car harness) to `J3` (VCU module).
+It is cut into two independent halves — `FR_VEH_P`/`FR_VEH_N` on `J4` and `FR_ECU_P`/`FR_ECU_N` on `J3` —
+each terminated in its own transceiver, with the microcontroller between them relaying frames. The bus can be
+observed and rewritten in transit rather than merely bridged.
 
 - **Controller:** Seeed **XIAO RP2350** module (`U4`), running [dynm/pico-flexray](https://github.com/dynm/pico-flexray)
 - **Transceivers:** two **NXP TJA1082** (`U5` VCU module side on `J3`, `U6` car harness side on `J4`), one per bus half. Logic pins run
@@ -42,7 +47,7 @@ its own transceiver, with the microcontroller between them relaying frames.
 The original harness board — relay `K1` plus the two DG419 analog switches — is
 **unchanged** and operates independently of the FlexRay circuit.
 
-### Mechanical and DRC notes
+## Mechanical
 
 - **Outline:** 98.0 × 58.0 mm. The four corners are arcs of **R3.8 mm** whose centres sit exactly on the
   mounting-hole centres, so each corner is concentric with its hole.
@@ -52,65 +57,29 @@ The original harness board — relay `K1` plus the two DG419 analog switches —
   *delete footprints with no symbol* when running **Update PCB from Schematic**.
 - **Edge-mounted connectors:** `J1`–`J4` overhang the board edge by design. `J3`/`J4` (JAE MX34032NF4)
   project 7.8 mm past the left and right edges respectively; their pads remain fully on the board.
-- **Custom DRC rule** (`Polestar_Flexray.kicad_dru`): exempts intra-footprint pad spacing on `U3` and `U8`
-  only. `U8`'s land pattern is based on TI drawing 4225320/A (RGY0020A), which places the exposed pad
-  0.025 mm from every perimeter pin. On this board the 20 perimeter pads are **deliberately extended
-  0.3 mm outward** beyond TI's pattern (extents about 3.9 × 4.9 mm instead of 3.3 × 4.3 mm), which opens that
-  gap to 0.325 mm. The pads are non-solder-mask-defined, so bridging to the exposed pad is controlled by the
-  stencil (78% paste coverage on pad 21) rather than by copper spacing. The rule is scoped to `U3`/`U8` so
-  every other footprint is still checked normally.
+- **Case:** a two-part printed enclosure, 106 × 65 × 28.4 mm, in [`3D models/Case/`](3D%20models/Case/).
+  It has STEP files for both halves, `Top.3mf`/`Bottom.3mf` ready to slice, and the parametric
+  [build123d](https://github.com/gumyr/build123d) source `flexray_case.py`.
 
-### Status
+## Status
 
 | | |
 |---|---|
-| Schematic | Complete — 80 components, 0 ERC errors |
-| Footprints & 3D models | All 80 components assigned and resolving |
-| Placement | Complete — 84 footprints (80 components + 4 mounting holes) on a 98 × 58 mm outline |
-| Routing | **Complete** — 1370 track segments, 224 vias, 0 unrouted. In1.Cu is a solid GND pour; In2.Cu is a +5V plane with a VIN island under the input and buck section; all pours filled |
-| DRC | 0 errors, 0 unconnected, 0 silkscreen warnings. The only warnings left are 12 footprints that differ from `Library/` (board-local silkscreen trims) and 4 schematic-parity notes for the `H1`–`H4` mounting holes, which have no symbols |
-| Pre-fab review | Done, all findings fixed. See [`DESIGN_REVIEW_2026-11-08.md`](DESIGN_REVIEW_2026-11-08.md) |
-| Fabrication | **Ordered** — assembled boards from JLCPCB, built from [`PCB Files/production/`](PCB%20Files/production/) |
-| Firmware | In Progress with Dev Board |
-| Bench testing | Procedure ready: [`BENCH_TEST.md`](BENCH_TEST.md) ([PDF](BENCH_TEST.pdf)). Waiting on boards |
-| Vehicle testing | Not started |
+| Design | Complete — 80 components, 0 ERC errors, 0 DRC errors |
+| Fabrication | **Produced** — assembled boards from JLCPCB |
+| Firmware | In progress |
+| Testing | **In progress** — in the vehicle, mapping firmware and signals |
 
-### Libraries
-
-Custom symbols and footprints live in [`Library/`](Library/), and [`PCB Files/`](PCB%20Files/) carries
-project-local `fp-lib-table` and `sym-lib-table` pointing at them through `${KIPRJMOD}`. The project
-therefore opens on a fresh clone without editing any global KiCad library table.
+## Files
 
 | | |
 |---|---|
-| `Library/Symbols/` | 6 symbol libraries — 17 custom symbols, all resolving |
-| `Library/Footprints.pretty/` | 91 footprints — the 33 used by this design all resolve |
+| [`PCB Files/`](PCB%20Files/) | KiCad project: `Polestar_Flexray.kicad_{pro,sch,pcb}` |
+| [`3D models/Case/`](3D%20models/Case/) | Enclosure (STEP, 3MF, build123d source, preview) |
 
-Everything else comes from stock KiCad libraries (`Device`, `power`, `Crystal`, `Inductor_SMD`,
-`Package_SO`, `Package_SON`, `MountingHole`).
-
-> [!NOTE]
-> **3D models are not included.** 44 of the model references point at a personal model directory
-> (`${KICAD_USER_3D_MODELS}`, 14 distinct files — the XIAO, both JAE connectors, Molex, TJA1082,
-> DG419, TCAN4550 and others). Those parts will render as bare pads in the 3D viewer on a clone.
-> The design, netlist, footprints and fabrication outputs are unaffected. The remaining 36 model
-> references resolve from stock KiCad.
-
-Project files live in [`PCB Files/`](PCB%20Files/) as `Polestar_Flexray.kicad_{pro,sch,pcb,dru}`.
-
-> [!IMPORTANT]
-> `Polestar_Flexray.kicad_dru` carries a custom DRC rule and should be kept beside the project files.
-> The current board passes DRC without it, but restoring `U8` to TI's exact land pattern would bring back
-> 20 false clearance errors. See **Mechanical and DRC notes** above.
-
-
-## Bench test before the car
-
-[`BENCH_TEST.md`](BENCH_TEST.md) (also as a printable [PDF](BENCH_TEST.pdf)) is a step-by-step check of a
-freshly assembled board using only a multimeter and a current-limited bench supply. It confirms the box is
-electrically invisible to the car while unpowered, that no rail is shorted, that nothing from the box drives a
-harness pin, and that the relays fall back to passthrough when power is removed. Every step has a picture
-rendered from the KiCad model showing exactly what to probe.
+The schematic and board carry their own copies of every symbol and footprint, so the project opens on a
+fresh clone without any extra libraries. Some 3D models point at a personal model directory and will show
+as bare pads in KiCad's 3D viewer; the design itself is unaffected.
 
 ## Support
 
@@ -122,4 +91,4 @@ Licensed under the [CERN Open Hardware Licence Version 2 - Strongly Reciprocal](
 
 ## Disclaimer
 
-This is a community hardware design shared as-is, with no warranty. It is designed specifically for Volvo/Polestar vehicles — using it on other platforms is unverified. **Use at your own risk.** Review the design review's blockers before fabricating or installing in a vehicle.
+This is a community hardware design shared as-is, with no warranty. It is designed specifically for Volvo/Polestar vehicles — using it on other platforms is unverified. **Use at your own risk.**
