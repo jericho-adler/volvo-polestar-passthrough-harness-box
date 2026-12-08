@@ -47,22 +47,6 @@ observed and rewritten in transit rather than merely bridged.
 The original harness board — relay `K1` plus the two DG419 analog switches — is
 **unchanged** and operates independently of the FlexRay circuit.
 
-## Mechanical
-
-- **Outline:** 98.0 × 58.0 mm. The four corners are arcs of **R3.8 mm** whose centres sit exactly on the
-  mounting-hole centres, so each corner is concentric with its hole.
-- **Mounting:** 4 × M3 holes, 3.2 mm drill, **non-plated**, inset 3.8 mm from both edges (`H1`–`H4`).
-  They are deliberately non-plated so the enclosure screws do not bond chassis to board ground — harness
-  pin 13 is not board GND. They exist on the PCB only, with no schematic symbols, so do not tick
-  *delete footprints with no symbol* when running **Update PCB from Schematic**.
-- **Edge-mounted connectors:** `J1`–`J4` overhang the board edge by design. `J3`/`J4` (JAE MX34032NF4)
-  project 7.8 mm past the left and right edges respectively; their pads remain fully on the board.
-- **Case:** a two-part printed enclosure, 106 × 65 × 28.4 mm, in [`3D models/Case/`](3D%20models/Case/).
-  It has STEP files for both halves, `Top.3mf`/`Bottom.3mf` ready to slice, and the parametric
-  [build123d](https://github.com/gumyr/build123d) source `flexray_case.py`.
-
-  ![FlexRay case, exploded with the board in the tray, plus the assembled box and the lid underside](3D%20models/Case/FlexRay_Case_preview.png)
-
 ## Status
 
 | | |
