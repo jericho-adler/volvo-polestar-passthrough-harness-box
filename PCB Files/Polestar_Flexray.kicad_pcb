@@ -977,7 +977,7 @@
 				)
 			)
 		)
-		(property "Description" "Slkor SL201640M12P, LCSC/JLCPCB C5155517 - 40MHz fundamental, CL 12pF, ESR 40 ohm max, C0 3pF max, +-10ppm, +-20ppm over -40..+85C operating AND storage, SMD2016-4P, crystal on pins 1/3, case GND on 2/4. Replaces Huiyuan HY40MSMD2016DA1R30, which is rated only -20..+70C. Run deliberately below its 12pF CL: C17/C18 2.2pF plus the TCAN4550 pin capacitance (OSC1 10pF, OSC2 9pF, TI SLLA549) and ~2.5pF stray present ~8.3pF, giving an SLLA549 gain margin of ~4 (typ C0) instead of ~2.4 at a matched 12pF. Cost: frequency ~+40-65ppm high, irrelevant against the +-0.5pct CAN tolerance."
+		(property "Description" "Slkor SL201640M12P, LCSC/JLCPCB C5155517 - 40MHz fundamental, CL 12pF, ESR 40 ohm max, C0 3pF max, +-10ppm, +-20ppm over -40..+85C operating AND storage, SMD2016-4P, crystal on pins 1/3, case GND on 2/4. Replaces Huiyuan HY40MSMD2016DA1R30, which is rated only -20..+70C. Loaded by C17/C18 = 10pF C0G (since 2026-12-11) plus the TCAN4550 pin capacitance and stray, close to its 12pF CL. The earlier 2.2pF caps left the oscillator marginal on the built board: intermittent SPI/CAN errors, then the crystal stopped once warm."
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -14464,11 +14464,11 @@
 			)
 		)
 	)
-	(footprint "Footprints:FH 0603CG2R2C500NT"
+	(footprint "Footprints:Samsung CL10C100JB8NNNC"
 		(layer "F.Cu")
 		(uuid "a2bc33c7-79f8-41e8-8cb8-f2ad9ef4d7fb")
 		(at 155.55 92.9 90)
-		(descr "FH (Guangdong Fenghua) 0603CG2R2C500NT, 2.2pF 50V C0G/NP0 +-0.25pF 0603")
+		(descr "Samsung CL10C100JB8NNNC, 10pF 50V C0G +-5% 0603 (same land as FH 0603CG2R2C500NT)")
 		(property "Reference" "C18"
 			(at 0 -1.54 90)
 			(layer "F.SilkS")
@@ -14480,7 +14480,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2pF C0G"
+		(property "Value" "10pF C0G"
 			(at 1.54 1.05 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14492,7 +14492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C1651"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C1634"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14504,7 +14504,7 @@
 				)
 			)
 		)
-		(property "Description" "Crystal load capacitor CL1, on the crystal side of R16. FH (Guangdong Fenghua) 0603CG2R2C500NT, LCSC/JLCPCB C1651 - 2.2pF 50V C0G +-0.25pF 0603. Sized for Y1 (SL201640M12P, 12pF CL) run at ~8.3pF presented load for start-up margin - see Y1. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator. To pull the oscillator onto frequency, raise C17 and C18 together (10pF gives the matched 12pF load at lower gain margin)."
+		(property "Description" "Crystal load capacitor CL1, on the crystal side of R16. Samsung CL10C100JB8NNNC, LCSC/JLCPCB C1634 - 10pF 50V C0G +-5pct 0603. Gives Y1 (SL201640M12P) roughly its rated 12pF load. Was 2.2pF until 2026-12-11: on the built board that load was too light, the oscillator was marginal (intermittent TCAN4550 SPI and CAN errors) and stopped after several minutes as the board warmed. 10pF fitted by hand cured it. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator."
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14516,7 +14516,7 @@
 				)
 			)
 		)
-		(property "MFG Part #" "0603CG2R2C500NT"
+		(property "MFG Part #" "CL10C100JB8NNNC"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14528,7 +14528,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1651"
+		(property "JLCPCB Part #" "C1634"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -22311,11 +22311,11 @@
 			)
 		)
 	)
-	(footprint "Footprints:FH 0603CG2R2C500NT"
+	(footprint "Footprints:Samsung CL10C100JB8NNNC"
 		(layer "F.Cu")
 		(uuid "e5401656-f12f-43d2-9b12-fb1ae0fef651")
 		(at 163.6 92.9 90)
-		(descr "FH (Guangdong Fenghua) 0603CG2R2C500NT, 2.2pF 50V C0G/NP0 +-0.25pF 0603")
+		(descr "Samsung CL10C100JB8NNNC, 10pF 50V C0G +-5% 0603 (same land as FH 0603CG2R2C500NT)")
 		(property "Reference" "C17"
 			(at -1.95 -0.2 0)
 			(layer "F.SilkS")
@@ -22327,7 +22327,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2pF C0G"
+		(property "Value" "10pF C0G"
 			(at -1.54 -1.05 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22339,7 +22339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C1651"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C1634"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22351,7 +22351,7 @@
 				)
 			)
 		)
-		(property "Description" "Crystal load capacitor CL2, on OSC2 directly. FH (Guangdong Fenghua) 0603CG2R2C500NT, LCSC/JLCPCB C1651 - 2.2pF 50V C0G +-0.25pF 0603. Sized for Y1 (SL201640M12P, 12pF CL) run at ~8.3pF presented load for start-up margin - see Y1. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator. To pull the oscillator onto frequency, raise C17 and C18 together (10pF gives the matched 12pF load at lower gain margin)."
+		(property "Description" "Crystal load capacitor CL2, on OSC2 directly. Samsung CL10C100JB8NNNC, LCSC/JLCPCB C1634 - 10pF 50V C0G +-5pct 0603. Gives Y1 (SL201640M12P) roughly its rated 12pF load. Was 2.2pF until 2026-12-11: on the built board that load was too light, the oscillator was marginal (intermittent TCAN4550 SPI and CAN errors) and stopped after several minutes as the board warmed. 10pF fitted by hand cured it. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator."
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22363,7 +22363,7 @@
 				)
 			)
 		)
-		(property "MFG Part #" "0603CG2R2C500NT"
+		(property "MFG Part #" "CL10C100JB8NNNC"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -22375,7 +22375,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1651"
+		(property "JLCPCB Part #" "C1634"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)

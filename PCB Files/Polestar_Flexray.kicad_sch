@@ -55858,7 +55858,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 36.83) (xy 96.52 35.56)
+			(xy 91.44 36.83) (xy 91.44 35.56)
 		)
 		(stroke
 			(width 0)
@@ -55885,6 +55885,16 @@
 			(type default)
 		)
 		(uuid "1f25ddfa-f35f-48f8-ac20-f1385b8a3554")
+	)
+	(wire
+		(pts
+			(xy 96.52 38.1) (xy 99.06 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21bb0c9b-68b8-4b26-aaa3-0d67b066b6a2")
 	)
 	(wire
 		(pts
@@ -56018,7 +56028,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 35.56) (xy 99.06 35.56)
+			(xy 91.44 35.56) (xy 99.06 35.56)
 		)
 		(stroke
 			(width 0)
@@ -56425,6 +56435,16 @@
 			(type default)
 		)
 		(uuid "5c37454a-4abb-42ef-ae18-cf4dacb406a6")
+	)
+	(wire
+		(pts
+			(xy 96.52 46.99) (xy 99.06 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dbc5190-89f2-4046-bc73-7591f0266753")
 	)
 	(wire
 		(pts
@@ -57588,7 +57608,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 45.72) (xy 99.06 48.26)
+			(xy 96.52 45.72) (xy 96.52 46.99)
 		)
 		(stroke
 			(width 0)
@@ -58539,7 +58559,7 @@
 		(uuid "8a926aab-b783-4935-b9d1-fe1174cdfc74")
 	)
 	(label "VCU_C_P"
-		(at 99.06 48.26 0)
+		(at 99.06 46.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59203,6 +59223,17 @@
 				)
 			)
 		)
+		(property "Description" "Samsung CL21B106KAYQNNE, 10uF X7R 0805 (same part as C5 on +5V). VIO bulk capacitance per TI SLLSEZ5D sec 10."
+			(at 523.24 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C3039694"
 			(at 523.24 256.54 0)
 			(hide yes)
@@ -59215,17 +59246,6 @@
 			)
 		)
 		(property "MFG Part #" "CL21B106KAYQNNE"
-			(at 523.24 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Samsung CL21B106KAYQNNE, 10uF X7R 0805 (same part as C5 on +5V). VIO bulk capacitance per TI SLLSEZ5D sec 10."
 			(at 523.24 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -60006,6 +60026,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "automotive connector, 32 conductor, right angle"
+			(at 207.772 62.992 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C5359473"
 			(at 229.87 257.15 0)
 			(hide yes)
@@ -60028,17 +60059,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "automotive connector, 32 conductor, right angle"
-			(at 207.772 62.992 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "20"
@@ -60354,6 +60374,18 @@
 				)
 			)
 		)
+		(property "Description" "USB-C Connector 24 conductor, right angle, generic pins"
+			(at 31.242 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(property "JLCPCB Part #" "C134113"
 			(at 38.354 102.362 0)
 			(hide yes)
@@ -60374,18 +60406,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Description" "USB-C Connector 24 conductor, right angle, generic pins"
-			(at 31.242 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "A2"
@@ -60682,6 +60702,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 407.67 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C253330"
 			(at 407.67 290.83 0)
 			(hide yes)
@@ -60694,17 +60725,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ103"
-			(at 407.67 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 407.67 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -60785,6 +60805,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm ESR03EZPF3301 (JLCPCB C510091) 3.3K 1% 250mW anti-surge 0603. Series element of the shunt regulator feeding U1/U2 V+. 3.3K rather than 1K keeps the standby drain to about 0.6mA at 14.4V while still biasing D16 at 0.6-4mA across the whole input range. Anti-surge part because it dissipates ~0.13 W while D9 clamps VIN near 26 V."
+			(at 153.67 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C510091"
 			(at 153.67 21.59 0)
 			(hide yes)
@@ -60797,17 +60828,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPF3301"
-			(at 153.67 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm ESR03EZPF3301 (JLCPCB C510091) 3.3K 1% 250mW anti-surge 0603. Series element of the shunt regulator feeding U1/U2 V+. 3.3K rather than 1K keeps the standby drain to about 0.6mA at 14.4V while still biasing D16 at 0.6-4mA across the whole input range. Anti-surge part because it dissipates ~0.13 W while D9 clamps VIN near 26 V."
 			(at 153.67 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -60967,6 +60987,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 220.98 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1621"
 			(at 220.98 363.22 0)
 			(hide yes)
@@ -60979,17 +61010,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B472KB8NNNC"
-			(at 220.98 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 220.98 363.22 0)
 			(hide yes)
 			(show_name no)
@@ -61147,6 +61167,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 128.27 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1621"
 			(at 128.27 369.57 0)
 			(hide yes)
@@ -61159,17 +61190,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B472KB8NNNC"
-			(at 128.27 369.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 128.27 369.57 0)
 			(hide yes)
 			(show_name no)
@@ -61250,6 +61270,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 411.48 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 411.48 238.76 0)
 			(hide yes)
@@ -61262,17 +61293,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 411.48 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 411.48 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -61430,6 +61450,17 @@
 				)
 			)
 		)
+		(property "Description" "Local decoupling for the clamped DG419 supply rail, and the reservoir that supplies switching transients through the 3.3K series resistor."
+			(at 177.8 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 177.8 25.4 0)
 			(hide yes)
@@ -61442,17 +61473,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 177.8 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Local decoupling for the clamped DG419 supply rail, and the reservoir that supplies switching transients through the 3.3K series resistor."
 			(at 177.8 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -61534,6 +61554,17 @@
 				)
 			)
 		)
+		(property "Description" "Slkor SL201640M12P, LCSC/JLCPCB C5155517 - 40MHz fundamental, CL 12pF, ESR 40 ohm max, C0 3pF max, +-10ppm, +-20ppm over -40..+85C operating AND storage, SMD2016-4P, crystal on pins 1/3, case GND on 2/4. Replaces Huiyuan HY40MSMD2016DA1R30, which is rated only -20..+70C. Loaded by C17/C18 = 10pF C0G (since 2026-12-11) plus the TCAN4550 pin capacitance and stray, close to its 12pF CL. The earlier 2.2pF caps left the oscillator marginal on the built board: intermittent SPI/CAN errors, then the crystal stopped once warm."
+			(at 396.24 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C5155517"
 			(at 396.24 335.28 0)
 			(hide yes)
@@ -61546,17 +61577,6 @@
 			)
 		)
 		(property "MFG Part #" "SL201640M12P"
-			(at 396.24 335.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Slkor SL201640M12P, LCSC/JLCPCB C5155517 - 40MHz fundamental, CL 12pF, ESR 40 ohm max, C0 3pF max, +-10ppm, +-20ppm over -40..+85C operating AND storage, SMD2016-4P, crystal on pins 1/3, case GND on 2/4. Replaces Huiyuan HY40MSMD2016DA1R30, which is rated only -20..+70C. Run deliberately below its 12pF CL: C17/C18 2.2pF plus the TCAN4550 pin capacitance (OSC1 10pF, OSC2 9pF, TI SLLA549) and ~2.5pF stray present ~8.3pF, giving an SLLA549 gain margin of ~4 (typ C0) instead of ~2.4 at a matched 12pF. Cost: frequency ~+40-65ppm high, irrelevant against the +-0.5pct CAN tolerance."
 			(at 396.24 335.28 0)
 			(hide yes)
 			(show_name no)
@@ -61643,6 +61663,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 523.24 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 523.24 233.68 0)
 			(hide yes)
@@ -61655,17 +61686,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 523.24 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 523.24 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -61746,6 +61766,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 223.52 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 223.52 245.11 0)
 			(hide yes)
@@ -61758,17 +61789,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 223.52 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 223.52 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -61849,6 +61869,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "FlexRay bus ESD protection diode"
+			(at 103.632 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2905640"
 			(at -79.35 322.58 0)
 			(hide yes)
@@ -61871,17 +61902,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "FlexRay bus ESD protection diode"
-			(at 103.632 292.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -61989,6 +62009,17 @@
 				)
 			)
 		)
+		(property "Description" "Blocks back-feed from the DG419 supply into VIN. With the box dead but still inline, the live car bus pushes current through U1/U2 internal clamp diodes into V+; without this diode that current reaches the whole VIN rail."
+			(at 140.97 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C908228"
 			(at 140.97 21.59 0)
 			(hide yes)
@@ -62001,17 +62032,6 @@
 			)
 		)
 		(property "MFG Part #" "DSK14"
-			(at 140.97 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Blocks back-feed from the DG419 supply into VIN. With the box dead but still inline, the live car bus pushes current through U1/U2 internal clamp diodes into V+; without this diode that current reaches the whole VIN rail."
 			(at 140.97 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -62259,6 +62279,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 537.21 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 537.21 233.68 0)
 			(hide yes)
@@ -62271,17 +62302,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 537.21 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 537.21 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -62362,6 +62382,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 373.38 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C3039694"
 			(at 373.38 44.45 0)
 			(hide yes)
@@ -62374,17 +62405,6 @@
 			)
 		)
 		(property "MFG Part #" "CL21B106KAYQNNE"
-			(at 373.38 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 373.38 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -62543,6 +62563,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 198.12 245.11 0)
 			(hide yes)
@@ -62555,17 +62586,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 198.12 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 198.12 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -62646,6 +62666,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 345.44 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 345.44 67.31 0)
 			(hide yes)
@@ -62658,17 +62689,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 345.44 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 345.44 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -63005,7 +63025,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 36.83 0)
+		(at 91.44 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -63015,7 +63035,7 @@
 		(dnp no)
 		(uuid "367272d5-91cf-4d2f-b927-24266be4921c")
 		(property "Reference" "#PWR029"
-			(at 96.52 43.18 0)
+			(at 91.44 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63026,7 +63046,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 94.488 40.64 0)
+			(at 89.408 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -63037,7 +63057,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 36.83 0)
+			(at 91.44 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63048,7 +63068,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 36.83 0)
+			(at 91.44 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63059,7 +63079,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 36.83 0)
+			(at 91.44 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63529,6 +63549,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "Description" "TI TCAN4550-Q1 CAN FD controller (Bosch M_CAN 3.2.1.1) with integrated CAN FD transceiver and SPI host interface, up to 8 Mbps. VSUP 5.5-30 V with internal 5 V LDO, VIO 1.7-5.5 V, requires 20/40 MHz clock. VQFN-20 (RGY) 4.5x3.5 mm. AEC-Q100 Grade 1."
+			(at 454.66 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
 		(property "JLCPCB Part #" "C5215852"
 			(at 454.66 307.34 0)
 			(hide yes)
@@ -63542,18 +63574,6 @@
 			)
 		)
 		(property "MFG Part #" "TCAN4550RGYTQ1"
-			(at 454.66 307.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" "TI TCAN4550-Q1 CAN FD controller (Bosch M_CAN 3.2.1.1) with integrated CAN FD transceiver and SPI host interface, up to 8 Mbps. VSUP 5.5-30 V with internal 5 V LDO, VIO 1.7-5.5 V, requires 20/40 MHz clock. VQFN-20 (RGY) 4.5x3.5 mm. AEC-Q100 Grade 1."
 			(at 454.66 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -63728,6 +63748,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 487.68 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C20142038"
 			(at 487.68 325.12 0)
 			(hide yes)
@@ -63740,17 +63771,6 @@
 			)
 		)
 		(property "MFG Part #" "AC0603FR-7W60R4L"
-			(at 487.68 325.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 487.68 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -64373,6 +64393,17 @@
 				)
 			)
 		)
+		(property "Description" "5.1 V zener, SOD-123; orderable e.g. BZT52C5V1-7-F (Diodes Inc) or MMSZ5231B - any 5.1 V 500 mW SOD-123 part drops in. Gate-source clamp for Q1 (DMN3200U VGSS = +-8 V). With the 10K/3.3K divider it only conducts above ~20.6 V on IGN - jump start or load dump - and sinks under 2 mA at 40 V. Also clamps negative gate excursions at one diode drop."
+			(at 146.05 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C151588"
 			(at 146.05 139.7 0)
 			(hide yes)
@@ -64385,17 +64416,6 @@
 			)
 		)
 		(property "MFG Part #" "BZT52C5V1-7-F"
-			(at 146.05 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "5.1 V zener, SOD-123; orderable e.g. BZT52C5V1-7-F (Diodes Inc) or MMSZ5231B - any 5.1 V 500 mW SOD-123 part drops in. Gate-source clamp for Q1 (DMN3200U VGSS = +-8 V). With the 10K/3.3K divider it only conducts above ~20.6 V on IGN - jump start or load dump - and sinks under 2 mA at 40 V. Also clamps negative gate excursions at one diode drop."
 			(at 146.05 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -64555,6 +64575,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 386.08 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C29936"
 			(at 386.08 44.45 0)
 			(hide yes)
@@ -64567,17 +64598,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B105KA8NNN"
-			(at 386.08 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 386.08 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -64982,6 +65002,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 210.82 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C5290207"
 			(at 210.82 360.68 0)
 			(hide yes)
@@ -64994,17 +65025,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ470"
-			(at 210.82 360.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 210.82 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -65321,6 +65341,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 416.56 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C51205"
 			(at 416.56 68.58 0)
 			(hide yes)
@@ -65333,17 +65364,6 @@
 			)
 		)
 		(property "MFG Part #" "CL31B475KBHNNNE"
-			(at 416.56 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 416.56 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -65424,6 +65444,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 436.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C29936"
 			(at 436.88 68.58 0)
 			(hide yes)
@@ -65436,17 +65467,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B105KA8NNN"
-			(at 436.88 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 436.88 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -65606,6 +65626,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 386.08 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 386.08 238.76 0)
 			(hide yes)
@@ -65618,17 +65649,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 386.08 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 386.08 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -65786,6 +65806,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm ESR03EZPF3301 (JLCPCB C510091) 3.3K 1% 250mW anti-surge 0603. Bottom leg of the IGN gate divider; D13 clamps the gate at 5.1 V above ~20.6 V on IGN."
+			(at 138.43 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C510091"
 			(at 138.43 147.32 0)
 			(hide yes)
@@ -65798,17 +65829,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPF3301"
-			(at 138.43 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm ESR03EZPF3301 (JLCPCB C510091) 3.3K 1% 250mW anti-surge 0603. Bottom leg of the IGN gate divider; D13 clamps the gate at 5.1 V above ~20.6 V on IGN."
 			(at 138.43 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -65889,6 +65909,17 @@
 				)
 			)
 		)
+		(property "Description" "Samsung CL05B103KA5NNNC, 10nF 25V X7R 0402. FB bypass required by TI SNAS660D Table 6-1, which calls for a 10-nF bypass capacitor immediately adjacent to pin 4. On fixed-output parts FB also sources the internal VCC regulator, so this must sit at the pin rather than out on the +5V bulk. 0402 chosen deliberately - it tucks closer to a 0.5mm-pitch VSON pad than an 0603 would."
+			(at 407.67 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C318576"
 			(at 407.67 77.47 0)
 			(hide yes)
@@ -65901,17 +65932,6 @@
 			)
 		)
 		(property "MFG Part #" "CL05B103KA5NNNC"
-			(at 407.67 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Samsung CL05B103KA5NNNC, 10nF 25V X7R 0402. FB bypass required by TI SNAS660D Table 6-1, which calls for a 10-nF bypass capacitor immediately adjacent to pin 4. On fixed-output parts FB also sources the internal VCC regulator, so this must sit at the pin rather than out on the +5V bulk. 0402 chosen deliberately - it tucks closer to a 0.5mm-pitch VSON pad than an 0603 would."
 			(at 407.67 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -65992,6 +66012,17 @@
 				)
 			)
 		)
+		(property "Description" "Crystal series damping, FITTED AS 0 OHM - pad retained so damping can be added after measurement. At 60R4 the TCAN4550 must overcome ESR plus Rd: per TI SLLA549 eq 33, gmcrit scales with (Rload + Rd), so 60R4 against the SL201640M12P 40 ohm max ESR roughly doubles the required transconductance and pushes the gain margin under the >5 that section 12 asks for. SLLA549 only calls for Rd when the measured drive level exceeds the crystal rating (SL201640M12P: 100uW max), so start at 0 ohm, measure drive level and negative resistance on the real board, and fit damping only if needed."
+			(at 382.27 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C21189"
 			(at 382.27 323.85 0)
 			(hide yes)
@@ -66004,17 +66035,6 @@
 			)
 		)
 		(property "MFG Part #" "0603WAF0000T5E"
-			(at 382.27 323.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Crystal series damping, FITTED AS 0 OHM - pad retained so damping can be added after measurement. At 60R4 the TCAN4550 must overcome ESR plus Rd: per TI SLLA549 eq 33, gmcrit scales with (Rload + Rd), so 60R4 against the SL201640M12P 40 ohm max ESR roughly doubles the required transconductance and pushes the gain margin under the >5 that section 12 asks for. SLLA549 only calls for Rd when the measured drive level exceeds the crystal rating (SL201640M12P: 100uW max), so start at 0 ohm, measure drive level and negative resistance on the real board, and fit damping only if needed."
 			(at 382.27 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -66096,6 +66116,18 @@
 				(justify bottom)
 			)
 		)
+		(property "Description" "Molex connector - 4 conductor, right angle"
+			(at 41.91 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(property "JLCPCB Part #" "C5354889"
 			(at 41.91 113.03 0)
 			(hide yes)
@@ -66109,18 +66141,6 @@
 			)
 		)
 		(property "MFG Part #" "212528-0400"
-			(at 41.91 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "Molex connector - 4 conductor, right angle"
 			(at 41.91 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -66440,6 +66460,17 @@
 				)
 			)
 		)
+		(property "Description" "NXP single-channel FlexRay transceiver, SO14"
+			(at 266.7 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2674434"
 			(at 266.7 241.3 0)
 			(hide yes)
@@ -66452,17 +66483,6 @@
 			)
 		)
 		(property "MFG Part #" "TJA1082TT,118"
-			(at 266.7 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "NXP single-channel FlexRay transceiver, SO14"
 			(at 266.7 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -66590,6 +66610,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Description" "Littelfuse uni-directional TVS diode, 16VDC"
+			(at 90.678 123.444 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C74561"
 			(at -100.94 127 0)
 			(hide yes)
@@ -66612,17 +66643,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-			)
-		)
-		(property "Description" "Littelfuse uni-directional TVS diode, 16VDC"
-			(at 90.678 123.444 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "2"
@@ -66695,6 +66715,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm 1K 150V 250mw resistor, ESR series"
+			(at 130.81 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C253329"
 			(at 130.81 127 0)
 			(hide yes)
@@ -66707,17 +66738,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ102"
-			(at 130.81 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm 1K 150V 250mw resistor, ESR series"
 			(at 130.81 127 0)
 			(hide yes)
 			(show_name no)
@@ -66875,6 +66895,17 @@
 				)
 			)
 		)
+		(property "Description" "Omron G5V-2-H1 high-sensitivity DPDT (2c) signal relay, 12 VDC coil, 960 ohm / 12.5 mA / 150 mW"
+			(at 118.11 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C128021"
 			(at 118.11 328.93 0)
 			(hide yes)
@@ -66896,17 +66927,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Omron G5V-2-H1 high-sensitivity DPDT (2c) signal relay, 12 VDC coil, 960 ohm / 12.5 mA / 150 mW"
-			(at 118.11 328.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -67079,6 +67099,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "Diodes Inc MOSFET 650mW 30Vdss"
+			(at 138.43 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C461018"
 			(at 127 339.7 0)
 			(hide yes)
@@ -67101,17 +67132,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "Diodes Inc MOSFET 650mW 30Vdss"
-			(at 138.43 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -67276,6 +67296,17 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 105.41 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C83528"
 			(at 105.41 80.01 0)
 			(hide yes)
@@ -67297,17 +67328,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -67381,6 +67401,17 @@
 				)
 			)
 		)
+		(property "Description" "Omron G5V-2-H1 high-sensitivity DPDT (2c) signal relay, 12 VDC coil, 960 ohm / 12.5 mA / 150 mW"
+			(at 201.93 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C128021"
 			(at 201.93 330.2 0)
 			(hide yes)
@@ -67402,17 +67433,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Omron G5V-2-H1 high-sensitivity DPDT (2c) signal relay, 12 VDC coil, 960 ohm / 12.5 mA / 150 mW"
-			(at 201.93 330.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -67704,7 +67724,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2pF C0G"
+		(property "Value" "10pF C0G"
 			(at 384.81 345.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67715,7 +67735,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Footprints:FH 0603CG2R2C500NT"
+		(property "Footprint" "Footprints:Samsung CL10C100JB8NNNC"
 			(at 382.27 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -67726,7 +67746,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C1651"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C1634"
 			(at 382.27 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -67737,7 +67757,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1651"
+		(property "Description" "Crystal load capacitor CL1, on the crystal side of R16. Samsung CL10C100JB8NNNC, LCSC/JLCPCB C1634 - 10pF 50V C0G +-5pct 0603. Gives Y1 (SL201640M12P) roughly its rated 12pF load. Was 2.2pF until 2026-12-11: on the built board that load was too light, the oscillator was marginal (intermittent TCAN4550 SPI and CAN errors) and stopped after several minutes as the board warmed. 10pF fitted by hand cured it. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator."
 			(at 382.27 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -67748,7 +67768,7 @@
 				)
 			)
 		)
-		(property "MFG Part #" "0603CG2R2C500NT"
+		(property "JLCPCB Part #" "C1634"
 			(at 382.27 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -67759,7 +67779,7 @@
 				)
 			)
 		)
-		(property "Description" "Crystal load capacitor CL1, on the crystal side of R16. FH (Guangdong Fenghua) 0603CG2R2C500NT, LCSC/JLCPCB C1651 - 2.2pF 50V C0G +-0.25pF 0603. Sized for Y1 (SL201640M12P, 12pF CL) run at ~8.3pF presented load for start-up margin - see Y1. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator. To pull the oscillator onto frequency, raise C17 and C18 together (10pF gives the matched 12pF load at lower gain margin)."
+		(property "MFG Part #" "CL10C100JB8NNNC"
 			(at 382.27 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -67840,6 +67860,17 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 177.8 313.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C83528"
 			(at 177.8 313.69 0)
 			(hide yes)
@@ -67861,17 +67892,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 177.8 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -67945,6 +67965,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 118.11 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C5290207"
 			(at 118.11 372.11 0)
 			(hide yes)
@@ -67957,17 +67988,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ470"
-			(at 118.11 372.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 118.11 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -68126,6 +68146,17 @@
 				)
 			)
 		)
+		(property "Description" "16V zener clamping Q3 Vgs. Without it Vgs equals the battery voltage and would exceed the -20V rating when D9 clamps a transient at about 26V. 16V is chosen so the zener stays off at 14.4V charging - it then draws no standby current at all, which matters on a constant-battery input."
+			(at 78.74 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C397929"
 			(at 78.74 124.46 0)
 			(hide yes)
@@ -68138,17 +68169,6 @@
 			)
 		)
 		(property "MFG Part #" "BZT52C16-7-F"
-			(at 78.74 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "16V zener clamping Q3 Vgs. Without it Vgs equals the battery voltage and would exceed the -20V rating when D9 clamps a transient at about 26V. 16V is chosen so the zener stays off at 14.4V charging - it then draws no standby current at all, which matters on a constant-battery input."
 			(at 78.74 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -68227,6 +68247,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm 120 ohm 150V 250mw resistor, ESR series"
+			(at 81.28 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2846664"
 			(at 81.28 44.45 0)
 			(hide yes)
@@ -68239,17 +68270,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ121"
-			(at 81.28 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm 120 ohm 150V 250mw resistor, ESR series"
 			(at 81.28 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -68331,6 +68351,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "P-channel reverse-polarity pass FET. Drain (pads 5-8) on the fused battery, source (pads 1-3) on the VIN rail, so the body diode conducts battery-to-load and the channel then shorts it out. Reversed, the body diode blocks and Vgs falls to zero, isolating D9 and CR1 - which would otherwise forward-bias and short the battery. D14 clamps Vgs to 16V, inside the +-25V VGSS rating."
+			(at 71.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C508210"
 			(at 59.69 321.92 0)
 			(hide yes)
@@ -68353,17 +68384,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "P-channel reverse-polarity pass FET. Drain (pads 5-8) on the fused battery, source (pads 1-3) on the VIN rail, so the body diode conducts battery-to-load and the channel then shorts it out. Reversed, the body diode blocks and Vgs falls to zero, isolating D9 and CR1 - which would otherwise forward-bias and short the battery. D14 clamps Vgs to 16V, inside the +-25V VGSS rating."
-			(at 71.12 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "1"
@@ -68686,7 +68706,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C2073079"
+		(property "Description" "TI LM53601LQDSXRQ1, LCSC/JLCPCB C2073079 - automotive 1A 36V synchronous buck, FIXED 5.0V output, spread spectrum. Same die family, DSX0010A package and pinout as the LM53600LQDSXRQ1 it replaces (C2072602 had only 3 in stock on 2026-11-08); TI SNAS660D covers both. The 1A part wants a 4.7uH inductor with about 2A saturation (Table 9-2): L1 is XAL4030-472MEC, 4.6A. The fixed option is mandatory here: FB (pin 4) is tied straight to the output and also powers the internal VCC regulator, and pin 5 is AGND. On the ADJ part (LM53601AQDSXRQ1) FB needs an external divider and would regulate to about 1V, and pin 5 becomes BIAS - which is grounded in this design. C27 10nF is the FB bypass required by SNAS660D Table 6-1. LM536015QDSXRQ1 is the identical part without spread spectrum."
 			(at 375.92 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -68697,7 +68717,7 @@
 				)
 			)
 		)
-		(property "Description" "TI LM53601LQDSXRQ1, LCSC/JLCPCB C2073079 - automotive 1A 36V synchronous buck, FIXED 5.0V output, spread spectrum. Same die family, DSX0010A package and pinout as the LM53600LQDSXRQ1 it replaces (C2072602 had only 3 in stock on 2026-11-08); TI SNAS660D covers both. The 1A part wants a 4.7uH inductor with about 2A saturation (Table 9-2): L1 is XAL4030-472MEC, 4.6A. The fixed option is mandatory here: FB (pin 4) is tied straight to the output and also powers the internal VCC regulator, and pin 5 is AGND. On the ADJ part (LM53601AQDSXRQ1) FB needs an external divider and would regulate to about 1V, and pin 5 becomes BIAS - which is grounded in this design. C27 10nF is the FB bypass required by SNAS660D Table 6-1. LM536015QDSXRQ1 is the identical part without spread spectrum."
+		(property "JLCPCB Part #" "C2073079"
 			(at 375.92 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -68818,6 +68838,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "Diodes Inc MOSFET 650mW 30Vdss"
+			(at 461.01 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C461018"
 			(at 449.58 437.49 0)
 			(hide yes)
@@ -68840,17 +68871,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "Diodes Inc MOSFET 650mW 30Vdss"
-			(at 461.01 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -69015,6 +69035,17 @@
 				)
 			)
 		)
+		(property "Description" "Gate pulldown for Q3. Carries no current in normal operation - the gate is a MOSFET gate and D14 is off below 16V - so it costs nothing in standby. It only conducts when D14 clamps, about 100uA at a 26V transient."
+			(at 71.12 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C253331"
 			(at 71.12 137.16 0)
 			(hide yes)
@@ -69027,17 +69058,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ104"
-			(at 71.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Gate pulldown for Q3. Carries no current in normal operation - the gate is a MOSFET gate and D14 is off below 16V - so it costs nothing in standby. It only conducts when D14 clamps, about 100uA at a 26V transient."
 			(at 71.12 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -69118,6 +69138,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "CAN bus ESD protetion diode"
+			(at 162.052 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C15771"
 			(at -20.93 163.83 0)
 			(hide yes)
@@ -69140,17 +69171,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "CAN bus ESD protetion diode"
-			(at 162.052 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -69625,6 +69645,17 @@
 				)
 			)
 		)
+		(property "Description" "Vishay analog switch"
+			(at 125.73 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2673265"
 			(at 125.73 62.23 0)
 			(hide yes)
@@ -69646,17 +69677,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Vishay analog switch"
-			(at 125.73 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -69915,6 +69935,17 @@
 				)
 			)
 		)
+		(property "Description" "Vishay analog switch"
+			(at 125.73 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2673265"
 			(at 125.73 38.1 0)
 			(hide yes)
@@ -69936,17 +69967,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Vishay analog switch"
-			(at 125.73 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -70362,6 +70382,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 398.78 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C337485"
 			(at 398.78 44.45 0)
 			(hide yes)
@@ -70374,17 +70405,6 @@
 			)
 		)
 		(property "MFG Part #" "UMK325AB7106KM-P"
-			(at 398.78 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 398.78 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -70509,7 +70529,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2pF C0G"
+		(property "Value" "10pF C0G"
 			(at 412.75 345.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70520,7 +70540,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Footprints:FH 0603CG2R2C500NT"
+		(property "Footprint" "Footprints:Samsung CL10C100JB8NNNC"
 			(at 410.21 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -70531,7 +70551,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C1651"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C1634"
 			(at 410.21 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -70542,7 +70562,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1651"
+		(property "Description" "Crystal load capacitor CL2, on OSC2 directly. Samsung CL10C100JB8NNNC, LCSC/JLCPCB C1634 - 10pF 50V C0G +-5pct 0603. Gives Y1 (SL201640M12P) roughly its rated 12pF load. Was 2.2pF until 2026-12-11: on the built board that load was too light, the oscillator was marginal (intermittent TCAN4550 SPI and CAN errors) and stopped after several minutes as the board warmed. 10pF fitted by hand cured it. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator."
 			(at 410.21 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -70553,7 +70573,7 @@
 				)
 			)
 		)
-		(property "MFG Part #" "0603CG2R2C500NT"
+		(property "JLCPCB Part #" "C1634"
 			(at 410.21 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -70564,7 +70584,7 @@
 				)
 			)
 		)
-		(property "Description" "Crystal load capacitor CL2, on OSC2 directly. FH (Guangdong Fenghua) 0603CG2R2C500NT, LCSC/JLCPCB C1651 - 2.2pF 50V C0G +-0.25pF 0603. Sized for Y1 (SL201640M12P, 12pF CL) run at ~8.3pF presented load for start-up margin - see Y1. MUST be C0G: X7R drifts with temperature and DC bias and would pull the 40MHz oscillator. To pull the oscillator onto frequency, raise C17 and C18 together (10pF gives the matched 12pF load at lower gain margin)."
+		(property "MFG Part #" "CL10C100JB8NNNC"
 			(at 410.21 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -70645,6 +70665,17 @@
 				)
 			)
 		)
+		(property "Description" "NXP single-channel FlexRay transceiver, SO14"
+			(at 342.9 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2674434"
 			(at 342.9 242.57 0)
 			(hide yes)
@@ -70657,17 +70688,6 @@
 			)
 		)
 		(property "MFG Part #" "TJA1082TT,118"
-			(at 342.9 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "NXP single-channel FlexRay transceiver, SO14"
 			(at 342.9 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -70793,6 +70813,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm 120 ohm 150V 250mw resistor, ESR series"
+			(at 73.66 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2846664"
 			(at 73.66 44.45 0)
 			(hide yes)
@@ -70805,17 +70836,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ121"
-			(at 73.66 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm 120 ohm 150V 250mw resistor, ESR series"
 			(at 73.66 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -70896,6 +70916,17 @@
 				)
 			)
 		)
+		(property "Description" "Taiyo Yuden UMK325AB7106KM-P, 10uF 50V X7R 1210. VSUP bulk capacitance per TI SLLSEZ5D sec 10; 50V chosen because VIN is clamped by D9 (SMAJ16A) and VSUP max is 30V."
+			(at 537.21 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C337485"
 			(at 537.21 256.54 0)
 			(hide yes)
@@ -70908,17 +70939,6 @@
 			)
 		)
 		(property "MFG Part #" "UMK325AB7106KM-P"
-			(at 537.21 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Taiyo Yuden UMK325AB7106KM-P, 10uF 50V X7R 1210. VSUP bulk capacitance per TI SLLSEZ5D sec 10; 50V chosen because VIN is clamped by D9 (SMAJ16A) and VSUP max is 30V."
 			(at 537.21 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -71230,6 +71250,17 @@
 				)
 			)
 		)
+		(property "Description" "Samsung CL21B106KAYQNNE, 10uF 25V X7R 0805. Local bulk on the load side of D12 - the XIAO sits behind a series Schottky, and its own 10uF is downstream of the module ORing diode plus board trace."
+			(at 347.98 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C3039694"
 			(at 347.98 295.91 0)
 			(hide yes)
@@ -71242,17 +71273,6 @@
 			)
 		)
 		(property "MFG Part #" "CL21B106KAYQNNE"
-			(at 347.98 295.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Samsung CL21B106KAYQNNE, 10uF 25V X7R 0805. Local bulk on the load side of D12 - the XIAO sits behind a series Schottky, and its own 10uF is downstream of the module ORing diode plus board trace."
 			(at 347.98 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -71487,6 +71507,17 @@
 				)
 			)
 		)
+		(property "Description" "Coilcraft XAL4030-472MEC, LCSC/JLCPCB C19191688 - 4.7uH +-20pct, DCR 40.1 mohm, Isat 4.6A, AEC-Q200, 4x4x3.1mm. TI SNAS660D 9.2.1.2.1 / Table 9-2 recommends 4.7uH for the fixed 5V LM53600/LM53601 (about 2A saturation for the 1A LM53601 fitted as U3) and states the internal compensation is stable from 4 to 10uH. Ripple ~0.3A p-p at 13.5V/2.1MHz, ~0.6A p-p at 36V/1.5MHz. Same land as the XAL4040."
+			(at 416.56 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C19191688"
 			(at 416.56 45.72 0)
 			(hide yes)
@@ -71499,17 +71530,6 @@
 			)
 		)
 		(property "MFG Part #" "XAL4030-472MEC"
-			(at 416.56 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Coilcraft XAL4030-472MEC, LCSC/JLCPCB C19191688 - 4.7uH +-20pct, DCR 40.1 mohm, Isat 4.6A, AEC-Q200, 4x4x3.1mm. TI SNAS660D 9.2.1.2.1 / Table 9-2 recommends 4.7uH for the fixed 5V LM53600/LM53601 (about 2A saturation for the 1A LM53601 fitted as U3) and states the internal compensation is stable from 4 to 10uH. Ripple ~0.3A p-p at 13.5V/2.1MHz, ~0.6A p-p at 36V/1.5MHz. Same land as the XAL4040."
 			(at 416.56 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -71756,6 +71776,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 210.82 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C5290207"
 			(at 210.82 373.38 0)
 			(hide yes)
@@ -71768,17 +71799,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ470"
-			(at 210.82 373.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 210.82 373.38 0)
 			(hide yes)
 			(show_name no)
@@ -72171,6 +72191,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 457.2 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C253331"
 			(at 457.2 73.66 0)
 			(hide yes)
@@ -72183,17 +72214,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ104"
-			(at 457.2 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 457.2 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -72427,6 +72447,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm 120 ohm 150V 250mw resistor, ESR series"
+			(at 90.17 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2846664"
 			(at 90.17 67.31 0)
 			(hide yes)
@@ -72439,17 +72470,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ121"
-			(at 90.17 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm 120 ohm 150V 250mw resistor, ESR series"
 			(at 90.17 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -72609,6 +72629,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 502.92 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1621"
 			(at 502.92 335.28 0)
 			(hide yes)
@@ -72621,17 +72652,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B472KB8NNNC"
-			(at 502.92 335.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 502.92 335.28 0)
 			(hide yes)
 			(show_name no)
@@ -72710,6 +72730,17 @@
 				)
 			)
 		)
+		(property "Description" "DSK14 40V 1A Schottky (LCSC C908228). Isolates the XIAO 5V pad - which is raw USB VBUS - from the +5V rail, so plugging the XIAO USB-C in cannot fight the buck or back-feed VIN through the LM53600 high-side body diode. TJA1082 VCC stays on the buck side."
+			(at 355.6 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C908228"
 			(at 355.6 288.29 0)
 			(hide yes)
@@ -72722,17 +72753,6 @@
 			)
 		)
 		(property "MFG Part #" "DSK14"
-			(at 355.6 288.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "DSK14 40V 1A Schottky (LCSC C908228). Isolates the XIAO 5V pad - which is raw USB VBUS - from the +5V rail, so plugging the XIAO USB-C in cannot fight the buck or back-feed VIN through the LM53600 high-side body diode. TJA1082 VCC stays on the buck side."
 			(at 355.6 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -72824,6 +72844,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 492.76 303.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1623"
 			(at 492.76 303.53 0)
 			(hide yes)
@@ -72836,17 +72867,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B474KA8NNNC"
-			(at 492.76 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 492.76 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -72927,6 +72947,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 118.11 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C5290207"
 			(at 118.11 359.41 0)
 			(hide yes)
@@ -72939,17 +72970,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ470"
-			(at 118.11 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 118.11 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -73108,6 +73128,17 @@
 				)
 			)
 		)
+		(property "Description" "Clamps U1/U2 V+ to about 12V. The DG419LE is specified for a 3V to 16V supply (18V absolute max) but D9 does not break down until 17.8V, so without this the switches sit outside their rating between 16V and 17.8V on the input."
+			(at 162.56 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C124196"
 			(at 162.56 25.4 0)
 			(hide yes)
@@ -73120,17 +73151,6 @@
 			)
 		)
 		(property "MFG Part #" "BZT52C12-7-F"
-			(at 162.56 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Clamps U1/U2 V+ to about 12V. The DG419LE is specified for a 3V to 16V supply (18V absolute max) but D9 does not break down until 17.8V, so without this the switches sit outside their rating between 16V and 17.8V on the input."
 			(at 162.56 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -73211,6 +73231,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 510.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C309062"
 			(at 510.54 316.23 0)
 			(hide yes)
@@ -73223,17 +73254,6 @@
 			)
 		)
 		(property "MFG Part #" "CL32B226KAJNNNE"
-			(at 510.54 316.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 510.54 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -74091,6 +74111,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm 1K 150V 250mw resistor, ESR series"
+			(at 445.77 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C253329"
 			(at 445.77 231.14 0)
 			(hide yes)
@@ -74103,17 +74134,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ102"
-			(at 445.77 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm 1K 150V 250mw resistor, ESR series"
 			(at 445.77 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -74194,6 +74214,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "CAN bus ESD protetion diode"
+			(at 230.632 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C15771"
 			(at 47.65 163.83 0)
 			(hide yes)
@@ -74216,17 +74247,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "CAN bus ESD protetion diode"
-			(at 230.632 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -74314,6 +74334,17 @@
 				)
 			)
 		)
+		(property "Description" "Resistor"
+			(at 487.68 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C20142038"
 			(at 487.68 337.82 0)
 			(hide yes)
@@ -74326,17 +74357,6 @@
 			)
 		)
 		(property "MFG Part #" "AC0603FR-7W60R4L"
-			(at 487.68 337.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
 			(at 487.68 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -74494,6 +74514,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm ESR03EZPJ103 10K 0603. Top leg of the IGN gate divider: with R8 3.3K, Vgs = IGN x 0.248, so 3.6 V at 14.4 V against the DMN3200U +-8 V VGSS rating."
+			(at 138.43 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C253330"
 			(at 138.43 127 0)
 			(hide yes)
@@ -74506,17 +74537,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPJ103"
-			(at 138.43 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm ESR03EZPJ103 10K 0603. Top leg of the IGN gate divider: with R8 3.3K, Vgs = IGN x 0.248, so 3.6 V at 14.4 V against the DMN3200U +-8 V VGSS rating."
 			(at 138.43 127 0)
 			(hide yes)
 			(show_name no)
@@ -74596,6 +74616,17 @@
 				)
 			)
 		)
+		(property "Description" "Rohm ESR03EZPF3301 (JLCPCB C510091) 3.3K 1% 250mW anti-surge 0603. Q2 gate pull-down: with R9 1K in series from the 3.3 V GPIO, Q2 gate sees 2.5 V, and Q2 stays off while the XIAO boots or resets. 3.3K rather than 10K keeps R9 + R10 at 4.3K, inside the 8.2K maximum external pull-down of RP2350-A2 erratum E9."
+			(at 445.77 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C510091"
 			(at 445.77 246.38 0)
 			(hide yes)
@@ -74608,17 +74639,6 @@
 			)
 		)
 		(property "MFG Part #" "ESR03EZPF3301"
-			(at 445.77 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rohm ESR03EZPF3301 (JLCPCB C510091) 3.3K 1% 250mW anti-surge 0603. Q2 gate pull-down: with R9 1K in series from the 3.3 V GPIO, Q2 gate sees 2.5 V, and Q2 stays off while the XIAO boots or resets. 3.3K rather than 10K keeps R9 + R10 at 4.3K, inside the 8.2K maximum external pull-down of RP2350-A2 erratum E9."
 			(at 445.77 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -74699,6 +74719,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "CAN bus ESD protetion diode"
+			(at 195.072 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C15771"
 			(at 12.09 163.83 0)
 			(hide yes)
@@ -74721,17 +74752,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "CAN bus ESD protetion diode"
-			(at 195.072 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -74819,6 +74839,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 436.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C1591"
 			(at 436.88 43.18 0)
 			(hide yes)
@@ -74831,17 +74862,6 @@
 			)
 		)
 		(property "MFG Part #" "CL10B104KB8NNN"
-			(at 436.88 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 436.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -74997,6 +75017,17 @@
 				)
 			)
 		)
+		(property "Description" "Walter Elec 1206T3A63V, 3A 63V time-lag SMD fuse, 1206 (LCSC C354897). Sole overcurrent protection for the whole box, including the comma supply that leaves on J1 VBUS. Time-lag is the right characteristic here because the bulk capacitance plus the comma draw a large inrush. 63V is ample against a VIN clamped by D9 at about 26V. CONFIRM the 3A rating against the actual comma peak draw and the J2 pigtail wire gauge, and check the breaking capacity against the available fault current at the OBD tap - a fuse must interrupt, not just melt."
+			(at 54.61 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C354897"
 			(at 54.61 120.65 0)
 			(hide yes)
@@ -75009,17 +75040,6 @@
 			)
 		)
 		(property "MFG Part #" "1206T3A63V"
-			(at 54.61 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Walter Elec 1206T3A63V, 3A 63V time-lag SMD fuse, 1206 (LCSC C354897). Sole overcurrent protection for the whole box, including the comma supply that leaves on J1 VBUS. Time-lag is the right characteristic here because the bulk capacitance plus the comma draw a large inrush. 63V is ample against a VIN clamped by D9 at about 26V. CONFIRM the 3A rating against the actual comma peak draw and the J2 pigtail wire gauge, and check the breaking capacity against the available fault current at the OBD tap - a fuse must interrupt, not just melt."
 			(at 54.61 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -75256,6 +75276,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "CAN bus ESD protetion diode"
+			(at 264.922 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C15771"
 			(at 81.94 163.83 0)
 			(hide yes)
@@ -75278,17 +75309,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "CAN bus ESD protetion diode"
-			(at 264.922 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -75376,6 +75396,17 @@
 				)
 			)
 		)
+		(property "Description" "Unpolarized capacitor"
+			(at 457.2 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C309062"
 			(at 457.2 45.72 0)
 			(hide yes)
@@ -75388,17 +75419,6 @@
 			)
 		)
 		(property "MFG Part #" "CL32B226KAJNNNE"
-			(at 457.2 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
 			(at 457.2 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -75426,7 +75446,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 99.06 41.91 0)
+		(at 96.52 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -75436,7 +75456,7 @@
 		(dnp no)
 		(uuid "e6416436-888a-41e5-9f37-3b1b646af441")
 		(property "Reference" "R22"
-			(at 101.6 40.64 0)
+			(at 99.06 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -75447,7 +75467,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 101.6 43.18 0)
+			(at 99.06 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -75458,7 +75478,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:Rohm ESR03EZPJ121"
-			(at 99.06 41.91 0)
+			(at 96.52 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75469,29 +75489,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 99.06 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2846664"
-			(at 99.06 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG Part #" "ESR03EZPJ121"
-			(at 99.06 41.91 0)
+			(at 96.52 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75502,7 +75500,29 @@
 			)
 		)
 		(property "Description" "Switched CAN termination for the car-side pair, across VCU_C_P / VCU_C_N. Connected only when SBU1 is high and U2 selects NO, i.e. exactly when the car and camera buses are split and the car side would otherwise be unterminated. Mirrors R4 on the camera side, and matches comma harness box v3 where U2 NO (CAN0_L) feeds R6 120R across to CAN0_H."
-			(at 99.06 41.91 0)
+			(at 96.52 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2846664"
+			(at 96.52 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG Part #" "ESR03EZPJ121"
+			(at 96.52 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75582,6 +75602,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "FlexRay bus ESD protection diode"
+			(at 103.632 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C2905640"
 			(at -79.35 299.72 0)
 			(hide yes)
@@ -75604,17 +75635,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "FlexRay bus ESD protection diode"
-			(at 103.632 269.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "FT Rotation Offset" "180"
@@ -75802,6 +75822,17 @@
 				)
 			)
 		)
+		(property "Description" "Omron G5V-2-H1 high-sensitivity DPDT (2c) signal relay, 12 VDC coil, 960 ohm / 12.5 mA / 150 mW"
+			(at 90.17 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C128021"
 			(at 90.17 92.71 0)
 			(hide yes)
@@ -75823,17 +75854,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-		(property "Description" "Omron G5V-2-H1 high-sensitivity DPDT (2c) signal relay, 12 VDC coil, 960 ohm / 12.5 mA / 150 mW"
-			(at 90.17 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
@@ -76312,6 +76332,17 @@
 				(justify left top)
 			)
 		)
+		(property "Description" "automotive connector, 32 conductor, right angle"
+			(at 260.858 62.992 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB Part #" "C5359473"
 			(at 238.76 257.15 0)
 			(hide yes)
@@ -76334,17 +76365,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(property "Description" "automotive connector, 32 conductor, right angle"
-			(at 260.858 62.992 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "8"
@@ -76555,15 +76575,16 @@
 			"1aab2c3d-3ea4-4129-a404-2e85d7a9c250" "1b1890b5-08b8-4a8a-b185-2171ce499b9e"
 			"1b2df6c3-4668-44a6-a1db-39da6d3b9d77" "1ba05515-1e37-4995-8154-0a52bfed0cbe"
 			"1e40c0d8-e942-4265-80cf-52da6d94e109" "204ec25c-ab6f-4830-9e48-f644de6a06bd"
-			"223f0a1b-cd17-4455-a6ba-67760e33d021" "24753342-b74c-4faa-859a-0b018738a2ac"
-			"25d3ec27-a6ca-494c-a744-f11aba3624da" "2e3fb33f-f3fb-4bfa-b6e3-b1a8df5e13a0"
-			"30d91a35-a622-4dfb-b8b7-d2b19098eddd" "32b5a81d-d36a-4eed-aedb-85f44f940af8"
-			"350357fa-614a-4014-abd7-b719507c7604" "367272d5-91cf-4d2f-b927-24266be4921c"
-			"37748a9f-1a45-4da9-9c41-799cc69f681c" "39bd475c-1875-4a31-a834-80ffb12fb88b"
-			"3dc1e1dd-af83-4c92-90a5-ff2407f51d03" "44de4885-3a7c-4250-89eb-f055823f5cf4"
-			"4503d61e-b149-4ce1-85b2-b8b0a446faa6" "470012a6-31a6-4896-b324-133e7477a541"
-			"4847cf3e-1faa-4c98-b3a2-ab91fbfb8d2b" "513cc268-9573-43c4-9614-dc3193c9e4f1"
-			"576bf519-383d-40f3-a420-550a90d5ea1c" "59883816-fee4-42d0-9927-fbcc23f48696"
+			"21bb0c9b-68b8-4b26-aaa3-0d67b066b6a2" "223f0a1b-cd17-4455-a6ba-67760e33d021"
+			"24753342-b74c-4faa-859a-0b018738a2ac" "25d3ec27-a6ca-494c-a744-f11aba3624da"
+			"2e3fb33f-f3fb-4bfa-b6e3-b1a8df5e13a0" "30d91a35-a622-4dfb-b8b7-d2b19098eddd"
+			"32b5a81d-d36a-4eed-aedb-85f44f940af8" "350357fa-614a-4014-abd7-b719507c7604"
+			"367272d5-91cf-4d2f-b927-24266be4921c" "37748a9f-1a45-4da9-9c41-799cc69f681c"
+			"39bd475c-1875-4a31-a834-80ffb12fb88b" "3dc1e1dd-af83-4c92-90a5-ff2407f51d03"
+			"44de4885-3a7c-4250-89eb-f055823f5cf4" "4503d61e-b149-4ce1-85b2-b8b0a446faa6"
+			"470012a6-31a6-4896-b324-133e7477a541" "4847cf3e-1faa-4c98-b3a2-ab91fbfb8d2b"
+			"513cc268-9573-43c4-9614-dc3193c9e4f1" "576bf519-383d-40f3-a420-550a90d5ea1c"
+			"59883816-fee4-42d0-9927-fbcc23f48696" "5dbc5190-89f2-4046-bc73-7591f0266753"
 			"5dd8fc9c-15e6-45b9-a57c-9793bffd00c7" "6273a02a-0905-4894-a8df-252fa40632ee"
 			"63445bcb-b122-4609-aa74-5c446d705360" "71934281-1829-4b2e-9dae-c117855829f4"
 			"72eec60b-27fd-4113-b424-888ec21d55d6" "77ff7c74-eae2-4e1d-a3ac-45963963a4dd"
