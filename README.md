@@ -61,7 +61,7 @@ The original harness board — relay `K1` plus the two DG419 analog switches —
 | | |
 |---|---|
 | [`PCB Files/`](PCB%20Files/) | KiCad project: `Polestar_Flexray.kicad_{pro,sch,pcb}` |
-| [`3D models/`](3D%20models/) | Board STEP and render, and the bumper-case enclosure in `enclosure/`: `PolestarBox_Bottom.3mf` with a stepped or flat top (`PolestarBox_Top_Stepped.3mf`, `PolestarBox_Top_Flat.3mf`), multicolour parts for an AMS (body, bumpers, text), and a render |
+| [`3D models/`](3D%20models/) | Board STEP and render, and the bumper-case enclosure in `enclosure/`: `PolestarBox_Bottom.3mf` with a stepped or flat top (`PolestarBox_Top_Stepped.3mf`, `PolestarBox_Top_Flat.3mf`), multicolour parts for an AMS (body, bumpers, text), and renders of both versions (`PolestarBox_render.png` stepped, `PolestarBox_Flat_render.png` flat) |
 
 The schematic and board carry their own copies of every symbol and footprint, so the project opens on a
 fresh clone without any extra libraries. Some 3D models point at a personal model directory and will show
