@@ -14,6 +14,10 @@ vehicle's FlexRay bus.
 
 ![Assembled board render, showing the VCU and CAR Harness connectors, the XIAO RP2350 and the three relays](3D%20models/Polestar_Flexray.png)
 
+| Stepped lid | Flat lid |
+|---|---|
+| ![Bumper-case enclosure with the stepped lid, VCU label and chevrons pointing to the VCU connector end](3D%20models/enclosure/PolestarBox_render.png) | ![Bumper-case enclosure with the flat lid and the centred VCU badge with an arrow pointing to the VCU connector end](3D%20models/enclosure/PolestarBox_Flat_render.png) |
+
 ## Board
 
 - **Board:** 98.0 × 58.0 mm, 4-layer (F.Cu / In1.Cu=GND / In2.Cu / B.Cu), 80 components, 126 nets.
